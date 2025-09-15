@@ -1,0 +1,17 @@
+title: Zagnox
+description: >-
+  HTB Writeups, red teaming, cybersec blogs and random thoughts
+author:
+  name: Zagnox
+  email: zagnoxxx@proton.me
+  url: https://zagnox.github.io
+
+baseurl: /
+
+paginate: 3
+owner: Zagnox
+year: 2025
+
+theme: minima
+plugins:
+  - jekyll-feed

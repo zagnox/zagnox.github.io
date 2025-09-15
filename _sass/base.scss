@@ -1,0 +1,258 @@
+@import "rouge-base16-dark";
+@import "default_colors";
+
+$body-background: #1a1a1a !default; // Darker background for shell feel
+$body-foreground: #ff4040 !default; // Bright red text
+$header: #cc0000 !default; // Darker red for headings
+$blockquote-color: #ff6666 !default; // Lighter red for blockquotes
+$blockquote-border: #cc3333 !default; // Red border for blockquotes
+
+body {
+  margin: 0;
+  padding: 0;
+  background: $body-background url("../assets/bkg.png") 0 0;
+  color: $body-foreground;
+  font-size: 16px;
+  line-height: 1.5;
+  font-family: "Courier New", "Inconsolata", "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
+}
+
+/* General & 'Reset' Stuff */
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+section {
+  display: block;
+  margin: 0 0 20px 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 20px;
+}
+
+li {
+  line-height: 1.4;
+}
+
+/* Header, <header> */
+
+header {
+  background: rgba(20, 0, 0, 0.2); // Dark red-tinted background
+  border-bottom: 1px dashed $header;
+  padding: 20px;
+  margin: 0 0 40px 0;
+}
+
+.header-links {
+  text-align: center;
+}
+
+.header-link {
+  display: inline;
+}
+
+header h1 {
+  font-size: 24px;
+  line-height: 1.5;
+  margin: 0;
+  text-align: center;
+  font-weight: bold;
+  font-family: "Courier New", "Inconsolata", "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
+  color: $header;
+  text-shadow: 0 1px 1px rgba(255, 0, 0, 0.2),
+               0 0 5px rgba(255, 64, 64, 0.3);
+  letter-spacing: -1px;
+  -webkit-font-smoothing: antialiased;
+}
+
+header h2 {
+  font-size: 18px;
+  font-weight: 300;
+  color: #ff6666; // Lighter red for subtitle
+}
+
+/* Main Content */
+
+#main_content {
+  width: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+section img {
+  max-width: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: normal;
+  font-family: "Courier New", "Inconsolata", "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
+  color: $header;
+  letter-spacing: -0.03em;
+  text-shadow: 0 1px 1px rgba(255, 0, 0, 0.2),
+               0 0 5px rgba(255, 64, 64, 0.3);
+}
+
+#main_content h1 {
+  font-size: 30px;
+}
+
+#main_content h2 {
+  font-size: 24px;
+}
+
+#main_content h3 {
+  font-size: 18px;
+}
+
+#main_content h4 {
+  font-size: 14px;
+}
+
+#main_content h5 {
+  font-size: 12px;
+  text-transform: uppercase;
+  margin: 0 0 5px 0;
+}
+
+#main_content h6 {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #ff9999; // Softer red
+  margin: 0 0 5px 0;
+}
+
+dt {
+  font-style: italic;
+  font-weight: bold;
+}
+
+ul li {
+  list-style-image: url('../assets/bullet.png');
+}
+
+blockquote {
+  color: $blockquote-color;
+  padding-left: 10px;
+  border-left: 2px dashed $blockquote-border; // Dashed for shell style
+}
+
+pre {
+  background: rgba(20, 0, 0, 0.9); // Dark red-tinted console
+  border: 1px dashed #ff4040; // Red dashed border
+  padding: 10px;
+  font-size: 16px;
+  color: #ff6666; // Red text for code
+  border-radius: 0; // Sharp edges for terminal look
+  text-wrap: normal;
+  overflow: auto;
+  overflow-y: hidden;
+}
+
+code.highlighter-rouge {
+  background: rgba(20, 0, 0, 0.9);
+  border: 1px dashed #ff4040;
+  padding: 0px 3px;
+  margin: 0px -3px;
+  color: #ff9999; // Softer red for inline code
+  border-radius: 0;
+}
+
+table {
+  width: 100%;
+  margin: 0 0 20px 0;
+}
+
+th {
+  text-align: left;
+  border-bottom: 1px dashed #ff4040; // Red dashed border
+  padding: 5px 10px;
+}
+
+td {
+  padding: 5px 10px;
+}
+
+hr {
+  height: 0;
+  border: 0;
+  border-bottom: 1px dashed #ff4040; // Red dashed line
+  color: #ff4040;
+}
+
+/* Buttons */
+
+.btn {
+  display: inline-block;
+  background: none; // Flat for shell style
+  padding: 8px 18px;
+  border: 1px dashed #ff4040; // Red dashed border
+  color: #ff6666;
+  font-family: "Courier New", "Inconsolata", "Bitstream Vera Sans Mono", Terminal, monospace;
+  font-weight: bold;
+  font-size: 13px;
+  text-decoration: none;
+  text-shadow: none;
+}
+
+.btn:hover {
+  background: rgba(255, 64, 64, 0.2); // Subtle red hover
+  color: #ff9999;
+}
+
+.btn .icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin: 1px 8px 0 0;
+  float: left;
+}
+
+.btn-github .icon {
+  opacity: 0.6;
+  background: url("../images/blacktocat.png") 0 0 no-repeat;
+}
+
+/* Links */
+
+a {
+  color: #ff6666; // Light red links
+  text-shadow: 0 0 5px rgba(255, 102, 102, 0.5);
+}
+
+a:active, a:focus {
+  outline: 0;
+  border: none;
+  -moz-outline-style: none;
+}
+
+/* Clearfix */
+
+.cf:before, .cf:after {
+  content: "";
+  display: table;
+}
+
+.cf:after {
+  clear: both;
+}
+
+.cf {
+  zoom: 1;
+}
+
+/* Footer */
+
+.pagination, footer {
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  color: #ff6666;
+  border-top: 1px dashed #ff4040; // Red dashed border
+}
+
+#wrapper {
+  min-height: calc(100vh - 100px);
+}
